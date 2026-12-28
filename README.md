@@ -3,3 +3,17 @@
 Here is the Link for  Python for Data Science 
 https://github.com/monali-cloud/Python_for_DataScience
 
+#I'm Learning about machine Learning models 
+# curently worked on
+- Linear Regression
+- Logistic Regression
+- Support Vector machine
+- Decision Tree
+- K nearest Neighbour
+- Random Forest Classifier
+
+  Tools
+  - Google Collab
+  - Jupyter Notebook
+
+
