@@ -10,11 +10,12 @@ https://github.com/monali-cloud/Python_for_DataScience
 - Support Vector machine
 - Decision Tree
 - K nearest Neighbour
-#Essemble Learning
+
+ #**Essemble Learning**
 - Random Forest Classifier- Iris dataset 
 - Bagging : Customer Churn Prediction
 
-  Tools
+**#Tools**
   - Google Collab
   - Jupyter Notebook
 
