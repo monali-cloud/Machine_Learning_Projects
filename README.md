@@ -14,6 +14,7 @@ https://github.com/monali-cloud/Python_for_DataScience
  #**Essemble Learning**
 - Random Forest Classifier- Iris dataset 
 - Bagging : Customer Churn Prediction
+- AdaBoost : Credit card Fraud Detection
 
 **#Tools**
   - Google Collab
