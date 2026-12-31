@@ -20,9 +20,11 @@ https://github.com/monali-cloud/Python_for_DataScience
    - Wine CLass PredictionUsing
    - Handwritten Digit Recognition app (0-9)
 
+**Model Evaluation & Improvement**
+- Confusion Matrix
+- Precision, Recall, F1-score
+- 
 
-**#Model Evaluation & Improvement**
--
 
 **#Tools**
   - Google Collab
