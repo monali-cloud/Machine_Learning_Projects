@@ -16,8 +16,9 @@ https://github.com/monali-cloud/Python_for_DataScience
 - Bagging : Customer Churn Prediction
 - AdaBoost : Credit card Fraud Detection
 - Gradient Boosting : Breast Cancer Dataset
-- XGBoost : 1. Wine CLass PredictionUsing
-            2. 
+- XGBoost :
+   - Wine CLass PredictionUsing
+   - Handwritten Digit Recognition app (0-9)
 
 **#Tools**
   - Google Collab
