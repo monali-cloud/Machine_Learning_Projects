@@ -23,6 +23,9 @@ https://github.com/monali-cloud/Python_for_DataScience
 **Model Evaluation & Improvement**
 - Confusion Matrix
 - Precision, Recall, F1-score
+- ROC & AUC Curve:
+  - Customer Purchase Prediction using Logistic Regression
+  - Breast cancer Prediction using Logistic Regression
 - 
 
 
