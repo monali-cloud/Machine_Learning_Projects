@@ -26,7 +26,7 @@ https://github.com/monali-cloud/Python_for_DataScience
 - ROC & AUC Curve:
   - Customer Purchase Prediction using Logistic Regression
   - Breast cancer Prediction using Logistic Regression
-- 
+- Cross Validation
 
 
 **#Tools**
